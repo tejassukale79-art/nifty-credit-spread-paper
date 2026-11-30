@@ -1149,3 +1149,5 @@
 2026-11-30 09:10:07  NSE holiday calendar loaded (16 closed days)
 2026-11-30 09:10:07  restored open position: bear_call 25850/26250
 2026-11-30 09:10:07  holding 1/1 positions
+2026-11-30 13:21:08  SL hit 25850/26250: MTM -2,964 <= -2,696
+2026-11-30 13:21:08  CLOSED bear_call 25850/26250 (SL) net -3,088
