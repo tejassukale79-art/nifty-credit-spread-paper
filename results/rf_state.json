@@ -2,18 +2,18 @@
  "position": null,
  "live": null,
  "last_signal": {
-  "ts": "2026-12-01T15:18:39.082061",
+  "ts": "2026-12-01T15:23:39.667510",
   "dte": 0,
   "threshold": 13.0,
   "eligible": false,
   "armed": true,
   "spot": 25989.7,
   "expiry": "2026-12-01",
-  "edr": 2.79,
-  "entropy": 0.97384,
-  "disp": 0.3485,
-  "skew": 0.0658,
-  "strikes": 13,
+  "edr": 1.91,
+  "entropy": 0.94822,
+  "disp": 0.4953,
+  "skew": 0.5044,
+  "strikes": 14,
   "plan": {
    "kind": "PE",
    "structure": "bull put spread",
@@ -23,11 +23,11 @@
    "lots": 5,
    "lot": 65,
    "qty": 325,
-   "sell_px": 14.95,
-   "buy_px": 0.15,
-   "credit": 14.7,
-   "credit_total": 4778,
-   "max_loss": 125222
+   "sell_px": 59.45,
+   "buy_px": 0.3,
+   "credit": 59.05,
+   "credit_total": 19191,
+   "max_loss": 110809
   }
  }
 }
