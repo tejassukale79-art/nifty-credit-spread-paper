@@ -2,32 +2,18 @@
  "position": null,
  "live": null,
  "last_signal": {
-  "ts": "2026-12-01T15:23:39.667510",
+  "ts": "2026-12-01T15:28:40.177187",
   "dte": 0,
   "threshold": 13.0,
   "eligible": false,
-  "armed": true,
-  "spot": 25989.7,
+  "armed": false,
+  "spot": 25893.25,
   "expiry": "2026-12-01",
-  "edr": 1.91,
-  "entropy": 0.94822,
-  "disp": 0.4953,
-  "skew": 0.5044,
-  "strikes": 14,
-  "plan": {
-   "kind": "PE",
-   "structure": "bull put spread",
-   "sell_strike": 26000,
-   "buy_strike": 25600,
-   "expiry": "2026-12-01",
-   "lots": 5,
-   "lot": 65,
-   "qty": 325,
-   "sell_px": 59.45,
-   "buy_px": 0.3,
-   "credit": 59.05,
-   "credit_total": 19191,
-   "max_loss": 110809
-  }
+  "edr": null,
+  "entropy": null,
+  "disp": null,
+  "skew": null,
+  "strikes": 0,
+  "note": "IV surface unavailable (at/near expiry or thin quotes)"
  }
 }
