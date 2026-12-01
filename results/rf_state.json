@@ -22,14 +22,14 @@
   "margin_blocked": 264571
  },
  "live": {
-  "ts": "2026-12-01 13:52:27",
-  "short_px": 14.5,
-  "long_px": 0.75,
-  "cost_to_close": 13.75,
-  "mtm": 33751.25,
+  "ts": "2026-12-01 13:57:28",
+  "short_px": 16.15,
+  "long_px": 0.8,
+  "cost_to_close": 15.35,
+  "mtm": 33231.25,
   "max_loss": 91780.0,
   "stop_at": -32123.0,
-  "mtm_pct_maxloss": 36.8
+  "mtm_pct_maxloss": 36.2
  },
  "last_signal": {
   "ts": "2026-11-30T13:21:25.009844",
