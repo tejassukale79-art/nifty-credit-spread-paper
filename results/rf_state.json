@@ -2,18 +2,18 @@
  "position": null,
  "live": null,
  "last_signal": {
-  "ts": "2026-12-02T10:35:10.900345",
+  "ts": "2026-12-02T10:40:11.656958",
   "dte": 6,
   "threshold": 13.0,
   "eligible": false,
   "armed": false,
-  "spot": 25608.75,
+  "spot": 25600.0,
   "expiry": "2026-12-08",
-  "edr": 173.16,
+  "edr": 176.6,
   "entropy": 0.99999,
-  "disp": 0.0058,
-  "skew": -0.0005,
-  "strikes": 21,
+  "disp": 0.0057,
+  "skew": -0.0001,
+  "strikes": 22,
   "plan": {
    "kind": "CE",
    "structure": "bear call spread",
@@ -23,11 +23,11 @@
    "lots": 5,
    "lot": 65,
    "qty": 325,
-   "sell_px": 229.8,
-   "buy_px": 80.7,
-   "credit": 149.0,
-   "credit_total": 48425,
-   "max_loss": 81575
+   "sell_px": 225.85,
+   "buy_px": 79.1,
+   "credit": 146.65,
+   "credit_total": 47661,
+   "max_loss": 82339
   }
  }
 }
