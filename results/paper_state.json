@@ -1,44 +1,4 @@
 {
- "positions": [
-  {
-   "date": "2026-12-02",
-   "expiry": "2026-12-08",
-   "type": "bear_call",
-   "kind": "CE",
-   "entry_ts": "2026-12-02 10:45:31",
-   "signal_ts": "2026-12-02 10:45:08",
-   "atm": 25600,
-   "lot": 65,
-   "short_strike": 25600,
-   "long_strike": 26000,
-   "credit": 140.59999999999997,
-   "margin": 16861.000000000004,
-   "margin_blocked": 52230,
-   "short_entry": 214.79999999999998,
-   "long_entry": 74.2,
-   "alpha": 0.11772151898734177,
-   "alpha2": 0.1016949152542373,
-   "spot_entry": 25586.5,
-   "exit_date": "2026-12-03"
-  }
- ],
- "live": [
-  {
-   "ts": "2026-12-02 15:30:08",
-   "type": "bear_call",
-   "kind": "CE",
-   "short_strike": 25600,
-   "long_strike": 26000,
-   "credit": 140.59999999999997,
-   "margin": 16861.000000000004,
-   "entry_ts": "2026-12-02 10:45:31",
-   "exit_date": "2026-12-03",
-   "short_px": 226.95,
-   "long_px": 74.95,
-   "cost_to_close": 152.0,
-   "mtm": -741.0000000000023,
-   "mtm_pct_margin": -4.394757131842726,
-   "sl_amount": 2529.1500000000005
-  }
- ]
+ "positions": [],
+ "live": []
 }
