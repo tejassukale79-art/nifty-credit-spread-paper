@@ -1,4 +1,44 @@
 {
- "positions": [],
- "live": []
+ "positions": [
+  {
+   "date": "2026-12-03",
+   "expiry": "2026-12-08",
+   "type": "bull_put",
+   "kind": "PE",
+   "entry_ts": "2026-12-03 10:23:33",
+   "signal_ts": "2026-12-03 10:23:08",
+   "atm": 25600,
+   "lot": 65,
+   "short_strike": 25600,
+   "long_strike": 25200,
+   "credit": 113.1,
+   "margin": 18648.5,
+   "margin_blocked": 52043,
+   "short_entry": 153.1,
+   "long_entry": 40.0,
+   "alpha": 0.9,
+   "alpha2": 0.9050847457627119,
+   "spot_entry": 25617.55,
+   "exit_date": "2026-12-04"
+  }
+ ],
+ "live": [
+  {
+   "ts": "2026-12-03 10:25:08",
+   "type": "bull_put",
+   "kind": "PE",
+   "short_strike": 25600,
+   "long_strike": 25200,
+   "credit": 113.1,
+   "margin": 18648.5,
+   "entry_ts": "2026-12-03 10:23:33",
+   "exit_date": "2026-12-04",
+   "short_px": 157.2,
+   "long_px": 41.7,
+   "cost_to_close": 115.49999999999999,
+   "mtm": -155.99999999999943,
+   "mtm_pct_margin": -0.8365284071104885,
+   "sl_amount": 2797.275
+  }
+ ]
 }
