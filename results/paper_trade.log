@@ -1183,3 +1183,4 @@
 2026-12-03 12:51:08  SL hit 25600/25200: MTM -2,834 <= -2,797
 2026-12-03 12:51:08  CLOSED bull_put 25600/25200 (SL) net -2,962
 2026-12-03 12:57:35  OPENED bull_put (1/1): sell 25500PE @ 146.45, buy 25100PE @ 35.70, credit 110.75, margin 18,801, SL 2,820, exit 2026-12-04 15:00
+2026-12-03 15:30:08  day done. open positions: 1/1 (state saved; run again tomorrow)
