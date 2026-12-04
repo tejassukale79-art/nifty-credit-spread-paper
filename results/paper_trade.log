@@ -1184,3 +1184,10 @@
 2026-12-03 12:51:08  CLOSED bull_put 25600/25200 (SL) net -2,962
 2026-12-03 12:57:35  OPENED bull_put (1/1): sell 25500PE @ 146.45, buy 25100PE @ 35.70, credit 110.75, margin 18,801, SL 2,820, exit 2026-12-04 15:00
 2026-12-03 15:30:08  day done. open positions: 1/1 (state saved; run again tomorrow)
+2026-12-04 09:10:07  ============================================================
+2026-12-04 09:10:07  paper trading start | SL 15% of margin | exit next day 15:00
+2026-12-04 09:10:08  warm-up spot: 2625 bars (2026-11-25 09:15:00 -> 2026-12-03 15:29:00)
+2026-12-04 09:10:08  trading expiry 2026-12-08, lot 65
+2026-12-04 09:10:09  NSE holiday calendar loaded (16 closed days)
+2026-12-04 09:10:09  restored open position: bull_put 25500/25100
+2026-12-04 09:10:09  holding 1/1 positions
