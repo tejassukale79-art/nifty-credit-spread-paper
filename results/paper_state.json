@@ -24,7 +24,7 @@
  ],
  "live": [
   {
-   "ts": "2026-12-04 11:21:08",
+   "ts": "2026-12-04 11:26:08",
    "type": "bull_put",
    "kind": "PE",
    "short_strike": 25500,
@@ -33,11 +33,11 @@
    "margin": 18801.25,
    "entry_ts": "2026-12-03 12:57:35",
    "exit_date": "2026-12-04",
-   "short_px": 55.65,
-   "long_px": 12.9,
-   "cost_to_close": 42.75,
-   "mtm": 4420.0,
-   "mtm_pct_margin": 23.509075194468455,
+   "short_px": 54.85,
+   "long_px": 12.8,
+   "cost_to_close": 42.05,
+   "mtm": 4465.5,
+   "mtm_pct_margin": 23.751080380293864,
    "sl_amount": 2820.1875
   }
  ]
