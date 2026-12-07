@@ -1199,3 +1199,4 @@
 2026-12-07 09:10:16  trading expiry 2026-12-08, lot 65
 2026-12-07 09:10:16  NSE holiday calendar loaded (16 closed days)
 2026-12-07 09:10:16  holding 0/1 positions
+2026-12-07 12:55:26  OPENED bull_put (1/1): sell 25750PE @ 78.75, buy 25350PE @ 8.05, credit 70.70, margin 21,404, SL 3,211, exit 2026-12-08 15:00
