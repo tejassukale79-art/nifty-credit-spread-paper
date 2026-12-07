@@ -7,12 +7,12 @@
   "candidates": []
  },
  "live": null,
- "heartbeat": "2026-12-04 15:35:09",
+ "heartbeat": "2026-12-07 09:14:18",
  "calendar": {
-  "ts": "2026-12-04 09:10:09",
-  "live": 0,
+  "ts": "2026-12-07 09:10:18",
+  "live": 1,
   "from_file": 0,
   "fo_ahead": [],
-  "entry_target": "2026-12-09"
+  "entry_target": "2026-12-10"
  }
 }
