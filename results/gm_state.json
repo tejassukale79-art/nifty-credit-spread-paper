@@ -37,28 +37,28 @@
  "margin_1lot": 146734,
  "margin_product": "MIS",
  "margin_ts": "2026-12-08 08:55:02",
- "heartbeat": "2026-12-08 18:40:05",
+ "heartbeat": "2026-12-08 18:45:10",
  "ltp": {
-  "px": 128746.0,
-  "ts": "2026-12-08 18:40:04"
+  "px": 128791.0,
+  "ts": "2026-12-08 18:45:10"
  },
  "signal": {
-  "bar": "2026-12-08 18:20:00",
-  "close": 128764.0,
+  "bar": "2026-12-08 18:30:00",
+  "close": 128785.0,
   "tenkan": 128925.0,
   "kijun": 128963.5,
-  "cci": -81.1,
+  "cci": -56.1,
   "regime": "bear",
   "signal": 0,
   "last_bar_of_session": false,
   "after_square_off": false
  },
- "last_bar": "2026-12-08 18:20:00",
+ "last_bar": "2026-12-08 18:30:00",
  "live": {
-  "ts": "2026-12-08 18:40:04",
-  "ltp": 128746.0,
-  "mtm": -610,
-  "mtm_pct_margin": -0.42,
-  "to_stop_pct": 0.952
+  "ts": "2026-12-08 18:45:10",
+  "ltp": 128791.0,
+  "mtm": -1060,
+  "mtm_pct_margin": -0.72,
+  "to_stop_pct": 0.917
  }
 }
