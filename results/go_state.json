@@ -13,7 +13,7 @@
   "range_hi": 129386.0,
   "range_lo": 127727.0
  },
- "note": null,
+ "note": "holding LONG overnight after 23:55",
  "pending_exit": null,
  "contract": {
   "symbol": "GOLDM27JANFUT",
@@ -32,11 +32,11 @@
  },
  "eligible_today": true,
  "traded_today": "2026-12-09",
- "heartbeat": "2026-12-09 23:56:00",
+ "heartbeat": "2026-12-09 23:57:00",
  "ltp": {
   "px": 128910.0,
   "src": "tick",
-  "ts": "23:56:00"
+  "ts": "23:56:59"
  },
  "kama": {
   "bar": "2026-12-09 23:00:00",
@@ -45,7 +45,7 @@
   "close": 128910.0
  },
  "live": {
-  "ts": "2026-12-09 23:56:00",
+  "ts": "2026-12-09 23:56:59",
   "ltp": 128910.0,
   "mtm": -5300
  }
