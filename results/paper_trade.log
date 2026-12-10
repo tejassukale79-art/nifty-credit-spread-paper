@@ -1218,3 +1218,10 @@
 2026-12-09 09:10:14  holding 1/1 positions
 2026-12-09 15:30:09  ERROR: HTTPSConnectionPool(host='api.upstox.com', port=443): Max retries exceeded with url: /v2/market-quote/ltp?instrument_key=NSE_FO%7C52801%2CNSE_FO%7C52775 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))
 2026-12-09 15:30:10  day done. open positions: 1/1 (state saved; run again tomorrow)
+2026-12-10 09:10:05  ============================================================
+2026-12-10 09:10:05  paper trading start | SL 15% of margin | exit next day 15:00
+2026-12-10 09:10:12  warm-up spot: 2653 bars (2026-12-01 09:15:00 -> 2026-12-09 15:38:00)
+2026-12-10 09:10:12  trading expiry 2026-12-15, lot 65
+2026-12-10 09:10:12  NSE holiday calendar loaded (16 closed days)
+2026-12-10 09:10:12  restored open position: bull_put 25750/25350
+2026-12-10 09:10:12  holding 1/1 positions
