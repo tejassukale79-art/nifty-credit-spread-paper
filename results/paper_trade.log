@@ -1228,3 +1228,4 @@
 2026-12-10 14:11:08  SL hit 25750/25350: MTM -3,240 <= -3,211
 2026-12-10 14:11:08  CLOSED bull_put 25750/25350 (SL) net -3,356
 2026-12-10 14:12:26  OPENED bear_call (1/1): sell 25750CE @ 173.15, buy 26150CE @ 40.20, credit 132.95, margin 17,358, SL 2,604, exit 2026-12-11 15:00
+2026-12-10 15:30:08  day done. open positions: 1/1 (state saved; run again tomorrow)
