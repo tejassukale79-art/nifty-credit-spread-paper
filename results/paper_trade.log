@@ -1237,3 +1237,6 @@
 2026-12-11 09:10:16  restored open position: bear_call 25750/26150
 2026-12-11 09:10:16  holding 1/1 positions
 2026-12-11 10:28:42  ERROR: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-11 12:49:08  SL hit 25750/26150: MTM -3,022 <= -2,604
+2026-12-11 12:49:08  CLOSED bear_call 25750/26150 (SL) net -3,151
+2026-12-11 12:49:57  OPENED bull_put (1/1): sell 25850PE @ 124.15, buy 25450PE @ 24.80, credit 99.35, margin 19,542, SL 2,931, exit 2026-12-14 15:00
