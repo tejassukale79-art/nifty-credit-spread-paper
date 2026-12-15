@@ -1249,3 +1249,10 @@
 2026-12-14 09:10:10  restored open position: bull_put 25850/25450
 2026-12-14 09:10:10  holding 1/1 positions
 2026-12-14 16:05:48  day done. open positions: 1/1 (state saved; run again tomorrow)
+2026-12-15 09:10:05  ============================================================
+2026-12-15 09:10:05  paper trading start | SL 15% of margin | exit next day 15:00
+2026-12-15 09:10:07  warm-up spot: 2307 bars (2026-12-07 09:15:00 -> 2026-12-14 15:38:00)
+2026-12-15 09:10:07  trading expiry 2026-12-15, lot 65
+2026-12-15 09:10:07  NSE holiday calendar loaded (16 closed days)
+2026-12-15 09:10:07  restored open position: bull_put 25850/25450
+2026-12-15 09:10:07  holding 1/1 positions
