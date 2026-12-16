@@ -16,20 +16,23 @@
   "close": "23:55",
   "note": null
  },
- "range": null,
- "eligible_today": false,
+ "range": {
+  "hi": 125649.0,
+  "lo": 124393.0
+ },
+ "eligible_today": true,
  "traded_today": null,
- "heartbeat": "2026-12-16 16:59:56",
+ "heartbeat": "2026-12-16 17:05:00",
  "ltp": {
-  "px": 124664.0,
+  "px": 124680.0,
   "src": "tick",
-  "ts": "16:59:56"
+  "ts": "17:05:00"
  },
  "kama": {
-  "bar": "2026-12-16 15:00:00",
-  "ha_c": 124620.8,
-  "kama": 125436.9,
-  "close": 124520.0
+  "bar": "2026-12-16 16:00:00",
+  "ha_c": 124580.5,
+  "kama": 125354.7,
+  "close": 124663.0
  },
  "live": null
 }
