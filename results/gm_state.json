@@ -23,22 +23,22 @@
  "margin_1lot": 130450,
  "margin_product": "MIS",
  "margin_ts": "2026-12-16 08:55:02",
- "heartbeat": "2026-12-16 21:28:09",
+ "heartbeat": "2026-12-16 21:33:13",
  "ltp": {
-  "px": 123744.0,
-  "ts": "2026-12-16 21:28:09"
+  "px": 123672.0,
+  "ts": "2026-12-16 21:33:13"
  },
  "signal": {
-  "bar": "2026-12-16 21:10:00",
-  "close": 123850.0,
-  "tenkan": 124270.5,
-  "kijun": 124496.0,
-  "cci": -158.9,
+  "bar": "2026-12-16 21:20:00",
+  "close": 123611.0,
+  "tenkan": 124112.5,
+  "kijun": 124416.0,
+  "cci": -175.4,
   "regime": "bear",
   "signal": 0,
   "last_bar_of_session": false,
   "after_square_off": false
  },
- "last_bar": "2026-12-16 21:10:00",
+ "last_bar": "2026-12-16 21:20:00",
  "live": null
 }
