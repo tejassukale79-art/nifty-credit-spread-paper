@@ -2,7 +2,17 @@
  "date": "2026-12-17",
  "watch_key": "MCX_FO|578779",
  "watching": "GOLDM27JANFUT",
- "position": null,
+ "position": {
+  "side": 1,
+  "entry": 125691.0,
+  "entry_ts": "2026-12-17 18:31:45",
+  "entry_bar": "2026-12-17 18:00:00",
+  "contract": "GOLDM27JANFUT",
+  "key": "MCX_FO|578779",
+  "expiry": "2027-01-05",
+  "range_hi": 125685.0,
+  "range_lo": 124500.0
+ },
  "note": null,
  "pending_exit": null,
  "contract": {
@@ -21,12 +31,12 @@
   "lo": 124500.0
  },
  "eligible_today": true,
- "traded_today": null,
- "heartbeat": "2026-12-17 18:27:58",
+ "traded_today": "2026-12-17",
+ "heartbeat": "2026-12-17 18:33:01",
  "ltp": {
-  "px": 125413.0,
+  "px": 125600.0,
   "src": "tick",
-  "ts": "18:27:58"
+  "ts": "18:33:01"
  },
  "kama": {
   "bar": "2026-12-17 17:00:00",
@@ -34,5 +44,9 @@
   "kama": 124718.5,
   "close": 125368.0
  },
- "live": null
+ "live": {
+  "ts": "2026-12-17 18:33:01",
+  "ltp": 125600.0,
+  "mtm": -910
+ }
 }
