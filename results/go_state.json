@@ -3,7 +3,7 @@
  "watch_key": "MCX_FO|578779",
  "watching": "GOLDM27JANFUT",
  "position": null,
- "note": null,
+ "note": "flat after 23:55",
  "pending_exit": null,
  "contract": {
   "symbol": "GOLDM27JANFUT",
@@ -22,11 +22,11 @@
  },
  "eligible_today": true,
  "traded_today": "2026-12-17",
- "heartbeat": "2026-12-17 23:56:49",
+ "heartbeat": "2026-12-17 23:57:00",
  "ltp": {
   "px": 126240.0,
   "src": "tick",
-  "ts": "23:56:49"
+  "ts": "23:56:59"
  },
  "kama": {
   "bar": "2026-12-17 23:00:00",
