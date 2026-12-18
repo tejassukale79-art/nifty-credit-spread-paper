@@ -1275,3 +1275,10 @@
 2026-12-17 09:10:07  holding 0/1 positions
 2026-12-17 09:16:44  waiting for the session's first candle (normal at open)
 2026-12-17 16:31:56  day done. open positions: 0/1 (state saved; run again tomorrow)
+2026-12-18 09:10:06  ============================================================
+2026-12-18 09:10:06  paper trading start | SL 15% of margin | exit next day 15:00
+2026-12-18 09:10:14  warm-up spot: 2693 bars (2026-12-09 09:15:00 -> 2026-12-17 15:39:00)
+2026-12-18 09:10:14  trading expiry 2026-12-22, lot 65
+2026-12-18 09:10:15  NSE holiday calendar loaded (16 closed days)
+2026-12-18 09:10:15  holding 0/1 positions
+2026-12-18 09:16:44  waiting for the session's first candle (normal at open)
