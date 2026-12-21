@@ -39,27 +39,27 @@
    "entry": 165.4,
    "bid_entry": 165.05,
    "premium_paid": 10751.0,
-   "last_ltp": 171.9
+   "last_ltp": 176.9
   }
  ],
  "live": {
-  "ts": "2026-12-21 12:01:39",
+  "ts": "2026-12-21 12:06:42",
   "positions": [
    {
     "strike": 25450,
     "side": "CE",
-    "ltp": 171.9,
+    "ltp": 176.9,
     "src": "tick",
-    "mtm": 422.5,
-    "mtm_pct": 3.93
+    "mtm": 747.5,
+    "mtm_pct": 6.95
    }
   ],
-  "total_mtm": 422.5
+  "total_mtm": 747.5
  },
- "heartbeat": "2026-12-21 12:01:39",
+ "heartbeat": "2026-12-21 12:06:42",
  "spot": {
-  "ltp": 25581.25,
-  "ts": "12:01:39",
+  "ltp": 25589.6,
+  "ts": "12:06:42",
   "src": "tick"
  }
 }
