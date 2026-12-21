@@ -1,0 +1,2 @@
+date,book,side,strike,expiry,lot,qty,key,check,trend,p_up,conf,R,spot_entry,target_spot,stop_px,exit_by,entry_ts,entry,bid_entry,premium_paid,margin_blocked,exit_ts,exit_reason,spot_exit,exit,ask_exit,gross_pnl,charges,net_pnl,pct,gpt_reason
+2026-12-21,strategy,PE,25700,2026-12-22,65,65,NSE_FO|58665,09:45,with,0.4401,0.0599,194.0,25612.7,25511.49,101.02,15:15,2026-12-21 09:45:33,134.7,134.5,8755.5,8843,2026-12-21 15:15:02,time,25545.55,159.55,159.9,1615.25,65.76,1549.49,18.45,

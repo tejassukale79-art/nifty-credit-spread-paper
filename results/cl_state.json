@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-21",
+ "expiry": "2026-12-22",
+ "lot": 65,
+ "checks": [
+  {
+   "check": "09:45",
+   "p": 0.4401,
+   "conf": 0.0599,
+   "side": "PE",
+   "R": 194.0,
+   "spot": 25608.5,
+   "trend": "with",
+   "signal": true
+  }
+ ],
+ "signal": {
+  "check": "09:45",
+  "t": "2026-12-21 09:45:00",
+  "S": 25608.5,
+  "K": 25600,
+  "p": 0.4401228473841087,
+  "conf": 0.05987715261589133,
+  "R": 194.0274295934291,
+  "side": "PE",
+  "dte": 1,
+  "trend": "with",
+  "strike": 25700,
+  "spot_open": 25730.15,
+  "day_high": 25761.15,
+  "day_low": 25581.05,
+  "expiry": "2026-12-22",
+  "lot": 65
+ },
+ "gpt": {
+  "decision": "error",
+  "error": "HTTP 429: {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}"
+ },
+ "positions": [],
+ "live": {
+  "ts": "2026-12-21 15:15:02",
+  "total_mtm": 0,
+  "positions": []
+ },
+ "heartbeat": "2026-12-21 15:15:02",
+ "day_ctx": {
+  "prev_close": 25728.55,
+  "prev_range_pct": 1.07,
+  "avg20_range_pct": 1.19
+ },
+ "threshold": 0.04800176618094994,
+ "est": {
+  "ts": "2026-12-21 09:40:09",
+  "spot": 25595.85,
+  "ce": {
+   "strike": 25500,
+   "bid": 153.0,
+   "ask": 153.35,
+   "prem": 9968
+  },
+  "pe": {
+   "strike": 25700,
+   "bid": 147.15,
+   "ask": 147.55,
+   "prem": 9591
+  }
+ },
+ "spot": {
+  "ltp": 25546.0,
+  "ts": "15:15:02"
+ },
+ "next_check": null,
+ "session_over": "15:15"
+}
