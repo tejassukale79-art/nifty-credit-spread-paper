@@ -2,17 +2,18 @@
  "position": null,
  "live": null,
  "last_signal": {
-  "ts": "2026-12-22T15:08:37.231208",
+  "ts": "2026-12-22T15:13:37.730913",
   "dte": 0,
   "threshold": 13.0,
   "eligible": false,
-  "armed": true,
-  "spot": 25415.6,
+  "armed": false,
+  "spot": 25426.6,
   "expiry": "2026-12-22",
-  "edr": 2.25,
-  "entropy": 0.95168,
-  "disp": 0.4225,
+  "edr": null,
+  "entropy": null,
+  "disp": null,
   "skew": null,
-  "strikes": 6
+  "strikes": 0,
+  "note": "IV surface unavailable (at/near expiry or thin quotes)"
  }
 }
