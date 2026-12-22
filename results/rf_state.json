@@ -2,17 +2,17 @@
  "position": null,
  "live": null,
  "last_signal": {
-  "ts": "2026-12-22T15:03:36.726883",
+  "ts": "2026-12-22T15:08:37.231208",
   "dte": 0,
   "threshold": 13.0,
   "eligible": false,
   "armed": true,
-  "spot": 25411.45,
+  "spot": 25415.6,
   "expiry": "2026-12-22",
-  "edr": 1.47,
-  "entropy": 0.91901,
-  "disp": 0.6233,
+  "edr": 2.25,
+  "entropy": 0.95168,
+  "disp": 0.4225,
   "skew": null,
-  "strikes": 11
+  "strikes": 6
  }
 }
