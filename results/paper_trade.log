@@ -1315,3 +1315,10 @@
 2026-12-23 12:44:28  OPENED bull_put (1/1): sell 25450PE @ 118.50, buy 25050PE @ 23.45, credit 95.05, margin 19,822, SL 2,973, exit 2026-12-24 15:00
 2026-12-23 15:30:08  woke after 15:30 - market closed, no action on stale quotes
 2026-12-23 15:30:08  day done. open positions: 1/1 (state saved; run again tomorrow)
+2026-12-24 09:10:02  ============================================================
+2026-12-24 09:10:02  paper trading start | SL 15% of margin | exit next day 15:00
+2026-12-24 09:10:04  warm-up spot: 2695 bars (2026-12-15 09:15:00 -> 2026-12-23 15:39:00)
+2026-12-24 09:10:04  trading expiry 2026-12-29, lot 65
+2026-12-24 09:10:05  NSE holiday calendar loaded (16 closed days)
+2026-12-24 09:10:05  restored open position: bull_put 25450/25050
+2026-12-24 09:10:05  holding 1/1 positions
