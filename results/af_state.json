@@ -3,17 +3,17 @@
  "expiry": "2026-12-29",
  "lot": 65,
  "alpha_now": {
-  "bar": "09:52",
-  "alpha": 0.819
+  "bar": "09:57",
+  "alpha": 0.181
  },
  "signal": null,
  "decision": null,
  "positions": [],
  "live": null,
- "heartbeat": "2026-12-24 09:55:13",
+ "heartbeat": "2026-12-24 10:00:16",
  "spot": {
-  "ltp": 25396.65,
-  "ts": "09:55:13",
+  "ltp": 25377.55,
+  "ts": "10:00:16",
   "src": "tick"
  }
 }
