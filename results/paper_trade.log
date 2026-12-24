@@ -1322,3 +1322,5 @@
 2026-12-24 09:10:05  NSE holiday calendar loaded (16 closed days)
 2026-12-24 09:10:05  restored open position: bull_put 25450/25050
 2026-12-24 09:10:05  holding 1/1 positions
+2026-12-24 10:16:08  SL hit 25450/25050: MTM -3,130 <= -2,973
+2026-12-24 10:16:08  CLOSED bull_put 25450/25050 (SL) net -3,250
