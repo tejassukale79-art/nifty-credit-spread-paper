@@ -1,9 +1,9 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "watch_key": "MCX_FO|578779",
  "watching": "GOLDM27JANFUT",
  "position": null,
- "note": "flat after 23:55",
+ "note": null,
  "pending_exit": null,
  "contract": {
   "symbol": "GOLDM27JANFUT",
@@ -16,13 +16,10 @@
   "close": "23:55",
   "note": null
  },
- "range": {
-  "hi": 124099.0,
-  "lo": 122861.0
- },
- "eligible_today": true,
- "traded_today": "2026-12-23",
- "heartbeat": "2026-12-23 23:57:00",
+ "range": null,
+ "eligible_today": false,
+ "traded_today": null,
+ "heartbeat": "2026-12-24 08:54:45",
  "ltp": {
   "px": 123566.0,
   "src": "tick",
