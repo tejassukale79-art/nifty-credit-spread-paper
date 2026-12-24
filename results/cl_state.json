@@ -1,101 +1,38 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "expiry": "2026-12-29",
  "lot": 65,
- "checks": [
-  {
-   "check": "09:45",
-   "p": 0.492,
-   "conf": 0.008,
-   "side": "PE",
-   "R": 192.1,
-   "spot": 25412.35,
-   "trend": "mixed",
-   "signal": false
-  },
-  {
-   "check": "10:15",
-   "p": 0.5192,
-   "conf": 0.0192,
-   "side": "CE",
-   "R": 178.2,
-   "spot": 25375.1,
-   "trend": "against",
-   "signal": false
-  },
-  {
-   "check": "10:45",
-   "p": 0.48,
-   "conf": 0.02,
-   "side": "PE",
-   "R": 165.5,
-   "spot": 25348.05,
-   "trend": "with",
-   "signal": false
-  },
-  {
-   "check": "11:15",
-   "p": 0.4873,
-   "conf": 0.0127,
-   "side": "PE",
-   "R": 153.0,
-   "spot": 25356.5,
-   "trend": "with",
-   "signal": false
-  },
-  {
-   "check": "11:45",
-   "p": 0.4948,
-   "conf": 0.0052,
-   "side": "PE",
-   "R": 142.0,
-   "spot": 25396.55,
-   "trend": "with",
-   "signal": false
-  },
-  {
-   "check": "12:15",
-   "p": 0.4912,
-   "conf": 0.0088,
-   "side": "PE",
-   "R": 131.5,
-   "spot": 25353.6,
-   "trend": "with",
-   "signal": false
-  }
- ],
+ "checks": [],
  "signal": null,
  "gpt": null,
  "positions": [],
  "live": null,
- "heartbeat": "2026-12-23 12:25:00",
+ "heartbeat": "2026-12-24 09:29:51",
  "day_ctx": {
-  "prev_close": 25465.2,
-  "prev_range_pct": 1.42,
-  "avg20_range_pct": 1.08
+  "prev_close": 25526.0,
+  "prev_range_pct": 0.84,
+  "avg20_range_pct": 1.06
  },
  "threshold": 0.04800176618094994,
  "est": {
-  "ts": "2026-12-23 12:11:20",
-  "spot": 25351.35,
+  "ts": "2026-12-24 09:25:05",
+  "spot": 25430.55,
   "ce": {
-   "strike": 25250,
-   "bid": 215.8,
-   "ask": 216.3,
-   "prem": 14060
+   "strike": 25350,
+   "bid": 186.8,
+   "ask": 187.2,
+   "prem": 12168
   },
   "pe": {
-   "strike": 25450,
-   "bid": 181.55,
-   "ask": 182.0,
-   "prem": 11830
+   "strike": 25550,
+   "bid": 176.6,
+   "ask": 177.1,
+   "prem": 11512
   }
  },
  "spot": {
-  "ltp": 25414.1,
-  "ts": "12:25:00"
+  "ltp": 25464.45,
+  "ts": "09:29:51"
  },
- "next_check": null,
- "note": "no signal at any checkpoint today",
- "session_over": "12:25"
+ "next_check": "09:45"
 }
