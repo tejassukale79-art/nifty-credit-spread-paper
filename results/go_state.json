@@ -3,7 +3,7 @@
  "watch_key": "MCX_FO|578779",
  "watching": "GOLDM27JANFUT",
  "position": null,
- "note": "flat after 23:55",
+ "note": "MCX closed today",
  "pending_exit": null,
  "contract": {
   "symbol": "GOLDM27JANFUT",
@@ -22,7 +22,7 @@
  },
  "eligible_today": true,
  "traded_today": null,
- "heartbeat": "2026-12-24 23:57:00",
+ "heartbeat": "2026-12-25 08:50:13",
  "ltp": {
   "px": 124622.0,
   "src": "tick",
