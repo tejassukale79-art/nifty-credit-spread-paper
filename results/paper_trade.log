@@ -1334,3 +1334,5 @@
 2026-12-25 09:10:04  NSE holiday calendar loaded (16 closed days)
 2026-12-25 09:10:04  restored open position: bear_call 25300/25700
 2026-12-25 09:10:04  holding 1/1 positions
+2026-12-25 15:30:08  woke after 15:30 - market closed, no action on stale quotes
+2026-12-25 15:30:08  day done. open positions: 1/1 (state saved; run again tomorrow)
