@@ -1,18 +1,39 @@
 {
- "position": null,
+ "position": {
+  "date": "2026-12-28",
+  "expiry": "2026-12-29",
+  "kind": "CE",
+  "entry_ts": "2026-12-28 09:30:02",
+  "spot_entry": 25181.55,
+  "short_strike": 25200,
+  "long_strike": 25600,
+  "width": 400,
+  "lot": 65,
+  "lots": 5,
+  "qty": 325,
+  "short_key": "NSE_FO|63821",
+  "long_key": "NSE_FO|64040",
+  "short_entry": 110.4,
+  "long_entry": 7.85,
+  "credit": 102.55,
+  "max_loss": 96671.25,
+  "edr": 7.36,
+  "skew": -0.0217,
+  "margin_blocked": 261400
+ },
  "live": null,
  "last_signal": {
-  "ts": "2026-12-28T09:24:01.558023",
+  "ts": "2026-12-28T09:30:02.403083",
   "dte": 1,
   "threshold": 13.0,
   "eligible": true,
   "armed": true,
-  "spot": 25192.75,
+  "spot": 25181.55,
   "expiry": "2026-12-29",
-  "edr": 8.33,
-  "entropy": 0.99755,
-  "disp": 0.1198,
-  "skew": -0.0194,
+  "edr": 7.36,
+  "entropy": 0.99685,
+  "disp": 0.1354,
+  "skew": -0.0217,
   "strikes": 21,
   "plan": {
    "kind": "CE",
@@ -23,11 +44,11 @@
    "lots": 5,
    "lot": 65,
    "qty": 325,
-   "sell_px": 113.5,
-   "buy_px": 8.65,
-   "credit": 104.75,
-   "credit_total": 34044,
-   "max_loss": 95956
+   "sell_px": 109.95,
+   "buy_px": 7.6,
+   "credit": 102.25,
+   "credit_total": 33231,
+   "max_loss": 96769
   }
  }
 }
