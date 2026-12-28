@@ -1,14 +1,14 @@
 {
- "date": "2026-12-24",
- "watch_key": "MCX_FO|578779",
- "watching": "GOLDM27JANFUT",
+ "date": "2026-12-28",
+ "watch_key": "MCX_FO|581880",
+ "watching": "GOLDM27FEBFUT",
  "position": null,
- "note": "MCX closed today",
+ "note": null,
  "pending_exit": null,
  "contract": {
-  "symbol": "GOLDM27JANFUT",
-  "key": "MCX_FO|578779",
-  "expiry": "2027-01-05",
+  "symbol": "GOLDM27FEBFUT",
+  "key": "MCX_FO|581880",
+  "expiry": "2027-02-05",
   "lot_size": 100
  },
  "session": {
@@ -16,13 +16,10 @@
   "close": "23:55",
   "note": null
  },
- "range": {
-  "hi": 125364.0,
-  "lo": 123865.0
- },
- "eligible_today": true,
+ "range": null,
+ "eligible_today": false,
  "traded_today": null,
- "heartbeat": "2026-12-25 08:50:13",
+ "heartbeat": "2026-12-28 08:54:54",
  "ltp": {
   "px": 124622.0,
   "src": "tick",
