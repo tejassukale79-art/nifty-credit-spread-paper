@@ -1,32 +1,32 @@
 {
  "position": null,
  "contract": {
-  "symbol": "GOLDM27JANFUT",
-  "key": "MCX_FO|578779",
-  "expiry": "2027-01-05",
+  "symbol": "GOLDM27FEBFUT",
+  "key": "MCX_FO|581880",
+  "expiry": "2027-02-05",
   "lot_size": 100
  },
  "session": {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "open": "09:00",
   "end": "23:55",
   "square_off": "23:25",
   "broker": "Upstox MIS",
   "us_dst": false,
-  "note": "MCX closed today"
+  "note": null
  },
  "today": {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "trades": 0,
   "net": 0
  },
- "margin_1lot": 127670,
+ "margin_1lot": 128545,
  "margin_product": "MIS",
- "margin_ts": "2026-12-25 08:55:02",
- "heartbeat": "2026-12-24 23:57:56",
+ "margin_ts": "2026-12-28 08:55:02",
+ "heartbeat": "2026-12-28 09:00:00",
  "ltp": {
-  "px": 124622.0,
-  "ts": "2026-12-24 23:57:56"
+  "px": 125489.0,
+  "ts": "2026-12-28 09:00:00"
  },
  "signal": {
   "bar": "2026-12-24 23:40:00",
