@@ -19,7 +19,7 @@
  "range": null,
  "eligible_today": false,
  "traded_today": null,
- "heartbeat": "2026-12-28 08:54:54",
+ "heartbeat": "2026-12-28 08:59:54",
  "ltp": {
   "px": 124622.0,
   "src": "tick",
