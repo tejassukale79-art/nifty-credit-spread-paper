@@ -3,17 +3,31 @@
  "expiry": "2026-12-29",
  "lot": 65,
  "alpha_now": {
-  "bar": "10:24",
-  "alpha": 0.511
+  "bar": "10:25",
+  "alpha": 0.186
  },
- "signal": null,
- "decision": null,
+ "signal": {
+  "bar": "2026-12-28 10:25:00",
+  "side": "CE",
+  "alpha": 0.1860759493670886,
+  "spot": 25293.0,
+  "atm": 25300,
+  "strike": 25200,
+  "move30": 0.376,
+  "iv": 14.37,
+  "f1": false,
+  "f2": true,
+  "take": false
+ },
+ "decision": "filtered",
  "positions": [],
  "live": null,
- "heartbeat": "2026-12-28 10:25:33",
+ "heartbeat": "2026-12-28 10:26:20",
  "spot": {
-  "ltp": 25295.45,
-  "ts": "10:25:33",
+  "ltp": 25297.15,
+  "ts": "10:26:20",
   "src": "tick"
- }
+ },
+ "note": "first signal failed a filter - no trade today",
+ "session_over": "10:26"
 }
