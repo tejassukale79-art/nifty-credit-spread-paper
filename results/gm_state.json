@@ -1,19 +1,5 @@
 {
- "position": {
-  "side": -1,
-  "entry": 124172.0,
-  "stop": 125413.7,
-  "lots": 1,
-  "entry_ts": "2026-12-28 09:10:01",
-  "entry_bar": "2026-12-28 09:10:00",
-  "contract": "GOLDM27FEBFUT",
-  "key": "MCX_FO|581880",
-  "margin_blocked": 128245,
-  "margin_product": "MIS",
-  "entry_tenkan": 124873.5,
-  "entry_kijun": 125052.0,
-  "entry_cci": -279.2
- },
+ "position": null,
  "contract": {
   "symbol": "GOLDM27FEBFUT",
   "key": "MCX_FO|581880",
@@ -31,34 +17,28 @@
  },
  "today": {
   "date": "2026-12-28",
-  "trades": 0,
-  "net": 0
+  "trades": 1,
+  "net": -5261
  },
  "margin_1lot": 128545,
  "margin_product": "MIS",
  "margin_ts": "2026-12-28 08:55:02",
- "heartbeat": "2026-12-28 23:19:44",
+ "heartbeat": "2026-12-28 23:24:47",
  "ltp": {
-  "px": 124650.0,
-  "ts": "2026-12-28 23:19:44"
+  "px": 124670.0,
+  "ts": "2026-12-28 23:24:47"
  },
  "signal": {
-  "bar": "2026-12-28 23:00:00",
-  "close": 124619.0,
+  "bar": "2026-12-28 23:10:00",
+  "close": 124650.0,
   "tenkan": 124667.5,
   "kijun": 124791.5,
-  "cci": -85.0,
+  "cci": -78.6,
   "regime": "bear",
-  "signal": -1,
+  "signal": 0,
   "last_bar_of_session": false,
   "after_square_off": false
  },
- "last_bar": "2026-12-28 23:00:00",
- "live": {
-  "ts": "2026-12-28 23:19:44",
-  "ltp": 124650.0,
-  "mtm": -4780,
-  "mtm_pct_margin": -3.73,
-  "to_stop_pct": 0.613
- }
+ "last_bar": "2026-12-28 23:10:00",
+ "live": null
 }
