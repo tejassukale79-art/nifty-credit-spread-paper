@@ -1,104 +1,38 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-28",
  "expiry": "2026-12-29",
  "lot": 65,
- "checks": [
-  {
-   "check": "09:45",
-   "p": 0.4956,
-   "conf": 0.0044,
-   "side": "PE",
-   "R": 188.4,
-   "spot": 25421.4,
-   "trend": "with",
-   "signal": false
-  },
-  {
-   "check": "10:15",
-   "p": 0.4601,
-   "conf": 0.0399,
-   "side": "PE",
-   "R": 175.3,
-   "spot": 25366.25,
-   "trend": "with",
-   "signal": false
-  },
-  {
-   "check": "10:45",
-   "p": 0.4727,
-   "conf": 0.0273,
-   "side": "PE",
-   "R": 163.1,
-   "spot": 25327.9,
-   "trend": "with",
-   "signal": false
-  },
-  {
-   "check": "11:15",
-   "p": 0.4499,
-   "conf": 0.0501,
-   "side": "PE",
-   "R": 151.9,
-   "spot": 25350.7,
-   "trend": "with",
-   "signal": true
-  }
- ],
- "signal": {
-  "check": "11:15",
-  "t": "2026-12-24 11:15:00",
-  "S": 25350.7,
-  "K": 25350,
-  "p": 0.4499083921921577,
-  "conf": 0.050091607807842276,
-  "R": 151.9169898734117,
-  "side": "PE",
-  "dte": 5,
-  "trend": "with",
-  "strike": 25450,
-  "spot_open": 25490.45,
-  "day_high": 25496.25,
-  "day_low": 25285.25,
-  "expiry": "2026-12-29",
-  "lot": 65
- },
- "gpt": {
-  "decision": "error",
-  "error": "HTTP 429: {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}"
- },
+ "checks": [],
+ "signal": null,
+ "gpt": null,
  "positions": [],
- "live": {
-  "ts": "2026-12-24 13:32:37",
-  "total_mtm": 0,
-  "positions": []
- },
- "heartbeat": "2026-12-24 13:32:37",
+ "live": null,
+ "heartbeat": "2026-12-28 09:29:51",
  "day_ctx": {
-  "prev_close": 25526.0,
-  "prev_range_pct": 0.84,
+  "prev_close": 25280.4,
+  "prev_range_pct": 0.96,
   "avg20_range_pct": 1.06
  },
  "threshold": 0.04800176618094994,
  "est": {
-  "ts": "2026-12-24 11:10:51",
-  "spot": 25338.25,
+  "ts": "2026-12-28 09:25:05",
+  "spot": 25200.4,
   "ce": {
-   "strike": 25250,
-   "bid": 196.5,
-   "ask": 196.95,
-   "prem": 12802
+   "strike": 25100,
+   "bid": 181.4,
+   "ask": 181.9,
+   "prem": 11824
   },
   "pe": {
-   "strike": 25450,
-   "bid": 170.25,
-   "ask": 170.65,
-   "prem": 11092
+   "strike": 25300,
+   "bid": 124.6,
+   "ask": 124.95,
+   "prem": 8122
   }
  },
  "spot": {
-  "ltp": 25273.6,
-  "ts": "13:32:37"
+  "ltp": 25180.7,
+  "ts": "09:29:51"
  },
- "next_check": null,
- "session_over": "13:32"
+ "next_check": "09:45"
 }
