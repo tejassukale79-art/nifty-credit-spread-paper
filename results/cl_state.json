@@ -1,101 +1,12 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "expiry": "2026-12-29",
  "lot": 65,
- "checks": [
-  {
-   "check": "09:45",
-   "p": 0.4558,
-   "conf": 0.0442,
-   "side": "PE",
-   "R": 189.1,
-   "spot": 25216.7,
-   "trend": "with",
-   "signal": false
-  },
-  {
-   "check": "10:15",
-   "p": 0.4538,
-   "conf": 0.0462,
-   "side": "PE",
-   "R": 174.5,
-   "spot": 25207.4,
-   "trend": "with",
-   "signal": false
-  },
-  {
-   "check": "10:45",
-   "p": 0.5131,
-   "conf": 0.0131,
-   "side": "CE",
-   "R": 163.5,
-   "spot": 25334.55,
-   "trend": "with",
-   "signal": false
-  },
-  {
-   "check": "11:15",
-   "p": 0.5223,
-   "conf": 0.0223,
-   "side": "CE",
-   "R": 151.7,
-   "spot": 25348.7,
-   "trend": "with",
-   "signal": false
-  },
-  {
-   "check": "11:45",
-   "p": 0.5419,
-   "conf": 0.0419,
-   "side": "CE",
-   "R": 140.6,
-   "spot": 25327.7,
-   "trend": "with",
-   "signal": false
-  },
-  {
-   "check": "12:15",
-   "p": 0.4821,
-   "conf": 0.0179,
-   "side": "PE",
-   "R": 130.6,
-   "spot": 25258.9,
-   "trend": "with",
-   "signal": false
-  }
- ],
+ "checks": [],
  "signal": null,
  "gpt": null,
  "positions": [],
  "live": null,
- "heartbeat": "2026-12-28 12:25:13",
- "day_ctx": {
-  "prev_close": 25280.4,
-  "prev_range_pct": 0.96,
-  "avg20_range_pct": 1.06
- },
- "threshold": 0.04800176618094994,
- "est": {
-  "ts": "2026-12-28 12:11:17",
-  "spot": 25286.35,
-  "ce": {
-   "strike": 25200,
-   "bid": 151.85,
-   "ask": 152.25,
-   "prem": 9896
-  },
-  "pe": {
-   "strike": 25400,
-   "bid": 127.9,
-   "ask": 128.2,
-   "prem": 8333
-  }
- },
- "spot": {
-  "ltp": 25287.0,
-  "ts": "12:25:13"
- },
- "next_check": null,
- "note": "no signal at any checkpoint today",
- "session_over": "12:25"
+ "heartbeat": "2026-12-29 09:25:03",
+ "note": "expiry day - no trade"
 }
