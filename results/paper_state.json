@@ -1,4 +1,26 @@
 {
- "positions": [],
+ "positions": [
+  {
+   "date": "2026-12-29",
+   "expiry": "2026-12-29",
+   "type": "bear_call",
+   "kind": "CE",
+   "entry_ts": "2026-12-29 10:15:24",
+   "signal_ts": "2026-12-29 10:15:08",
+   "atm": 25350,
+   "lot": 65,
+   "short_strike": 25350,
+   "long_strike": 25750,
+   "credit": 57.650000000000006,
+   "margin": 22252.75,
+   "margin_blocked": 86245,
+   "short_entry": 58.650000000000006,
+   "long_entry": 1.0,
+   "alpha": 0.06582278481012659,
+   "alpha2": 0.09152542372881356,
+   "spot_entry": 25365.4,
+   "exit_date": "2026-12-29"
+  }
+ ],
  "live": []
 }
