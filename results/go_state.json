@@ -13,7 +13,7 @@
   "range_hi": 125750.0,
   "range_lo": 124809.0
  },
- "note": null,
+ "note": "holding SHORT overnight after 23:55",
  "pending_exit": null,
  "contract": {
   "symbol": "GOLDM27FEBFUT",
@@ -32,20 +32,20 @@
  },
  "eligible_today": true,
  "traded_today": "2026-12-29",
- "heartbeat": "2026-12-29 23:55:16",
+ "heartbeat": "2026-12-29 23:57:00",
  "ltp": {
   "px": 123840.0,
   "src": "tick",
-  "ts": "23:55:16"
+  "ts": "23:56:59"
  },
  "kama": {
-  "bar": "2026-12-29 22:00:00",
-  "ha_c": 123894.5,
-  "kama": 124448.1,
-  "close": 123866.0
+  "bar": "2026-12-29 23:00:00",
+  "ha_c": 123819.2,
+  "kama": 124205.8,
+  "close": 123840.0
  },
  "live": {
-  "ts": "2026-12-29 23:55:16",
+  "ts": "2026-12-29 23:56:59",
   "ltp": 123840.0,
   "mtm": 9650
  }
