@@ -19,11 +19,11 @@
  "range": null,
  "eligible_today": false,
  "traded_today": null,
- "heartbeat": "2026-12-29 15:24:31",
+ "heartbeat": "2026-12-29 15:29:34",
  "ltp": {
-  "px": 125400.0,
+  "px": 125489.0,
   "src": "tick",
-  "ts": "15:24:31"
+  "ts": "15:29:34"
  },
  "kama": {
   "bar": "2026-12-29 14:00:00",
