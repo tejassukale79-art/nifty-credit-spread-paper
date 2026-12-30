@@ -2,12 +2,23 @@
  "date": "2026-12-30",
  "expiry": "2027-01-05",
  "lot": 65,
- "checks": [],
+ "checks": [
+  {
+   "check": "09:45",
+   "p": 0.5019,
+   "conf": 0.0019,
+   "side": "CE",
+   "R": 193.7,
+   "spot": 25474.45,
+   "trend": "with",
+   "signal": false
+  }
+ ],
  "signal": null,
  "gpt": null,
  "positions": [],
  "live": null,
- "heartbeat": "2026-12-30 09:45:10",
+ "heartbeat": "2026-12-30 09:50:04",
  "day_ctx": {
   "prev_close": 25274.85,
   "prev_range_pct": 1.14,
@@ -31,8 +42,8 @@
   }
  },
  "spot": {
-  "ltp": 25479.05,
-  "ts": "09:45:10"
+  "ltp": 25467.9,
+  "ts": "09:50:04"
  },
- "next_check": "09:45"
+ "next_check": "10:15"
 }
