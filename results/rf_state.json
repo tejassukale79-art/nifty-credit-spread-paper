@@ -2,17 +2,17 @@
  "position": null,
  "live": null,
  "last_signal": {
-  "ts": "2026-12-30T12:31:21.052070",
+  "ts": "2026-12-30T12:36:21.627950",
   "dte": 6,
   "threshold": 13.0,
   "eligible": false,
   "armed": false,
-  "spot": 25199.35,
+  "spot": 25178.1,
   "expiry": "2027-01-05",
-  "edr": 49.5,
-  "entropy": 0.99993,
-  "disp": 0.0202,
-  "skew": -0.0021,
+  "edr": 22.01,
+  "entropy": 0.99966,
+  "disp": 0.0454,
+  "skew": -0.0086,
   "strikes": 21,
   "plan": {
    "kind": "CE",
@@ -23,11 +23,11 @@
    "lots": 5,
    "lot": 65,
    "qty": 325,
-   "sell_px": 173.3,
-   "buy_px": 37.4,
-   "credit": 135.8,
-   "credit_total": 44135,
-   "max_loss": 85865
+   "sell_px": 167.55,
+   "buy_px": 35.35,
+   "credit": 132.1,
+   "credit_total": 42932,
+   "max_loss": 87068
   }
  }
 }
