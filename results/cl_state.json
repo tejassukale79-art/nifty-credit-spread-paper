@@ -42,13 +42,85 @@
    "spot": 25282.2,
    "trend": "mixed",
    "signal": false
+  },
+  {
+   "check": "11:45",
+   "p": 0.4294,
+   "conf": 0.0706,
+   "side": "PE",
+   "R": 142.3,
+   "spot": 25274.55,
+   "trend": "with",
+   "signal": true
   }
  ],
- "signal": null,
- "gpt": null,
- "positions": [],
- "live": null,
- "heartbeat": "2026-12-30 11:41:21",
+ "signal": {
+  "check": "11:45",
+  "t": "2026-12-30 11:45:00",
+  "S": 25274.55,
+  "K": 25250,
+  "p": 0.4293849660396761,
+  "conf": 0.07061503396032393,
+  "R": 142.27690801135904,
+  "side": "PE",
+  "dte": 6,
+  "trend": "with",
+  "strike": 25350,
+  "spot_open": 25322.3,
+  "day_high": 25496.3,
+  "day_low": 25240.8,
+  "expiry": "2027-01-05",
+  "lot": 65
+ },
+ "gpt": {
+  "decision": "error",
+  "error": "HTTP 429: {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}"
+ },
+ "positions": [
+  {
+   "date": "2026-12-30",
+   "book": "strategy",
+   "side": "PE",
+   "strike": 25350,
+   "expiry": "2027-01-05",
+   "lot": 65,
+   "qty": 65,
+   "key": "NSE_FO|44052",
+   "check": "11:45",
+   "p_up": 0.4294,
+   "trend": "with",
+   "conf": 0.0706,
+   "R": 142.3,
+   "spot_entry": 25276.25,
+   "target_spot": 25203.41,
+   "stop_px": 118.88,
+   "exit_by": "15:15",
+   "entry_ts": "2026-12-30 11:45:29",
+   "entry": 158.5,
+   "bid_entry": 158.1,
+   "premium_paid": 10302.5,
+   "margin_blocked": 10319,
+   "gpt_reason": ""
+  }
+ ],
+ "live": {
+  "ts": "2026-12-30 11:46:19",
+  "total_mtm": 276.25,
+  "positions": [
+   {
+    "book": "strategy",
+    "strike": 25350,
+    "side": "PE",
+    "bid": 162.75,
+    "ask": 162.9,
+    "ltp": 162.9,
+    "spot": 25275.4,
+    "mtm": 276.25,
+    "mtm_pct": 2.68
+   }
+  ]
+ },
+ "heartbeat": "2026-12-30 11:46:19",
  "day_ctx": {
   "prev_close": 25274.85,
   "prev_range_pct": 1.14,
@@ -72,8 +144,8 @@
   }
  },
  "spot": {
-  "ltp": 25261.35,
-  "ts": "11:41:21"
+  "ltp": 25275.25,
+  "ts": "11:46:19"
  },
- "next_check": "11:45"
+ "next_check": null
 }
