@@ -20,46 +20,17 @@
   "take": true
  },
  "decision": "taken",
- "positions": [
-  {
-   "date": "2026-12-30",
-   "side": "CE",
-   "strike": 25300,
-   "expiry": "2027-01-05",
-   "lot": 65,
-   "qty": 65,
-   "key": "NSE_FO|44014",
-   "signal_bar": "10:26",
-   "alpha": 0.0418,
-   "move30_pct": -0.1995,
-   "atm_iv_pct": 11.24,
-   "spot_entry": 25414.45,
-   "stop_px": 181.3,
-   "entry_ts": "2026-12-30 10:27:20",
-   "entry": 259.0,
-   "bid_entry": 258.7,
-   "premium_paid": 16835.0,
-   "last_ltp": 192.0
-  }
- ],
+ "positions": [],
  "live": {
-  "ts": "2026-12-30 11:05:59",
-  "positions": [
-   {
-    "strike": 25300,
-    "side": "CE",
-    "ltp": 192.0,
-    "src": "tick",
-    "mtm": -4355.0,
-    "mtm_pct": -25.87
-   }
-  ],
-  "total_mtm": -4355.0
+  "ts": "2026-12-30 11:07:50",
+  "positions": [],
+  "total_mtm": 0
  },
- "heartbeat": "2026-12-30 11:05:59",
+ "heartbeat": "2026-12-30 11:07:50",
  "spot": {
-  "ltp": 25316.55,
-  "ts": "11:05:59",
+  "ltp": 25298.9,
+  "ts": "11:07:50",
   "src": "tick"
- }
+ },
+ "session_over": "11:07"
 }
