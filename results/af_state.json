@@ -1,12 +1,19 @@
 {
- "date": "2026-12-29",
- "expiry": "2026-12-29",
+ "date": "2026-12-30",
+ "expiry": "2027-01-05",
  "lot": 65,
- "alpha_now": null,
+ "alpha_now": {
+  "bar": "09:33",
+  "alpha": 0.423
+ },
  "signal": null,
  "decision": null,
  "positions": [],
  "live": null,
- "heartbeat": "2026-12-29 09:30:02",
- "note": "expiry day - no trade"
+ "heartbeat": "2026-12-30 09:34:59",
+ "spot": {
+  "ltp": 25472.2,
+  "ts": "09:34:59",
+  "src": "tick"
+ }
 }
