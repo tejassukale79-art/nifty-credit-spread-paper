@@ -2,17 +2,7 @@
  "date": "2026-12-30",
  "watch_key": "MCX_FO|581880",
  "watching": "GOLDM27FEBFUT",
- "position": {
-  "side": -1,
-  "entry": 123227.0,
-  "entry_ts": "2026-12-30 17:09:04",
-  "entry_bar": "2026-12-30 17:00:00",
-  "contract": "GOLDM27FEBFUT",
-  "key": "MCX_FO|581880",
-  "expiry": "2027-02-05",
-  "range_hi": 124224.0,
-  "range_lo": 123229.0
- },
+ "position": null,
  "note": null,
  "pending_exit": null,
  "contract": {
@@ -32,21 +22,17 @@
  },
  "eligible_today": true,
  "traded_today": "2026-12-30",
- "heartbeat": "2026-12-30 20:58:16",
+ "heartbeat": "2026-12-30 21:03:20",
  "ltp": {
-  "px": 123700.0,
+  "px": 123529.0,
   "src": "tick",
-  "ts": "20:58:16"
+  "ts": "21:03:20"
  },
  "kama": {
-  "bar": "2026-12-30 19:00:00",
-  "ha_c": 123251.8,
-  "kama": 123609.2,
-  "close": 123483.0
+  "bar": "2026-12-30 20:00:00",
+  "ha_c": 123629.2,
+  "kama": 123609.4,
+  "close": 123600.0
  },
- "live": {
-  "ts": "2026-12-30 20:58:16",
-  "ltp": 123700.0,
-  "mtm": -4730
- }
+ "live": null
 }
