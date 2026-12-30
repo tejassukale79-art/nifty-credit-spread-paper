@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "watch_key": "MCX_FO|581880",
  "watching": "GOLDM27FEBFUT",
  "position": {
@@ -13,7 +13,7 @@
   "range_hi": 125750.0,
   "range_lo": 124809.0
  },
- "note": "holding SHORT overnight after 23:55",
+ "note": null,
  "pending_exit": null,
  "contract": {
   "symbol": "GOLDM27FEBFUT",
@@ -26,13 +26,10 @@
   "close": "23:55",
   "note": null
  },
- "range": {
-  "hi": 125750.0,
-  "lo": 124809.0
- },
- "eligible_today": true,
- "traded_today": "2026-12-29",
- "heartbeat": "2026-12-29 23:57:00",
+ "range": null,
+ "eligible_today": false,
+ "traded_today": null,
+ "heartbeat": "2026-12-30 08:54:54",
  "ltp": {
   "px": 123840.0,
   "src": "tick",
