@@ -1,13 +1,13 @@
 {
  "positions": [],
  "scan": {
-  "ts": "2026-12-29 15:12:12",
-  "results_date": "2027-01-01",
-  "exit_date": "2026-12-31",
+  "ts": "2026-12-30 15:12:13",
+  "results_date": "2027-01-04",
+  "exit_date": "2027-01-01",
   "candidates": []
  },
  "live": null,
- "heartbeat": "2026-12-30 15:08:13",
+ "heartbeat": "2026-12-30 15:12:13",
  "calendar": {
   "ts": "2026-12-30 09:10:12",
   "live": 13,
