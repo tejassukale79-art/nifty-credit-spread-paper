@@ -1,9 +1,9 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "watch_key": "MCX_FO|581880",
  "watching": "GOLDM27FEBFUT",
  "position": null,
- "note": "flat after 23:55",
+ "note": null,
  "pending_exit": null,
  "contract": {
   "symbol": "GOLDM27FEBFUT",
@@ -16,13 +16,10 @@
   "close": "23:55",
   "note": null
  },
- "range": {
-  "hi": 124224.0,
-  "lo": 123229.0
- },
- "eligible_today": true,
- "traded_today": "2026-12-30",
- "heartbeat": "2026-12-30 23:57:00",
+ "range": null,
+ "eligible_today": false,
+ "traded_today": null,
+ "heartbeat": "2026-12-31 08:54:54",
  "ltp": {
   "px": 123150.0,
   "src": "tick",
