@@ -12,13 +12,23 @@
    "spot": 25115.1,
    "trend": "against",
    "signal": false
+  },
+  {
+   "check": "10:15",
+   "p": 0.4552,
+   "conf": 0.0448,
+   "side": "PE",
+   "R": 178.2,
+   "spot": 25123.65,
+   "trend": "against",
+   "signal": false
   }
  ],
  "signal": null,
  "gpt": null,
  "positions": [],
  "live": null,
- "heartbeat": "2026-12-31 10:10:23",
+ "heartbeat": "2026-12-31 10:15:32",
  "day_ctx": {
   "prev_close": 25078.65,
   "prev_range_pct": 1.87,
@@ -42,8 +52,8 @@
   }
  },
  "spot": {
-  "ltp": 25114.2,
-  "ts": "10:10:23"
+  "ltp": 25142.0,
+  "ts": "10:15:24"
  },
  "next_check": "10:15"
 }
