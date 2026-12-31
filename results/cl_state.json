@@ -1,114 +1,38 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "expiry": "2027-01-05",
  "lot": 65,
- "checks": [
-  {
-   "check": "09:45",
-   "p": 0.5019,
-   "conf": 0.0019,
-   "side": "CE",
-   "R": 193.7,
-   "spot": 25474.45,
-   "trend": "with",
-   "signal": false
-  },
-  {
-   "check": "10:15",
-   "p": 0.5233,
-   "conf": 0.0233,
-   "side": "CE",
-   "R": 178.5,
-   "spot": 25427.25,
-   "trend": "with",
-   "signal": false
-  },
-  {
-   "check": "10:45",
-   "p": 0.4688,
-   "conf": 0.0312,
-   "side": "PE",
-   "R": 165.3,
-   "spot": 25368.2,
-   "trend": "against",
-   "signal": false
-  },
-  {
-   "check": "11:15",
-   "p": 0.4801,
-   "conf": 0.0199,
-   "side": "PE",
-   "R": 153.3,
-   "spot": 25282.2,
-   "trend": "mixed",
-   "signal": false
-  },
-  {
-   "check": "11:45",
-   "p": 0.4294,
-   "conf": 0.0706,
-   "side": "PE",
-   "R": 142.3,
-   "spot": 25274.55,
-   "trend": "with",
-   "signal": true
-  }
- ],
- "signal": {
-  "check": "11:45",
-  "t": "2026-12-30 11:45:00",
-  "S": 25274.55,
-  "K": 25250,
-  "p": 0.4293849660396761,
-  "conf": 0.07061503396032393,
-  "R": 142.27690801135904,
-  "side": "PE",
-  "dte": 6,
-  "trend": "with",
-  "strike": 25350,
-  "spot_open": 25322.3,
-  "day_high": 25496.3,
-  "day_low": 25240.8,
-  "expiry": "2027-01-05",
-  "lot": 65
- },
- "gpt": {
-  "decision": "error",
-  "error": "HTTP 429: {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}"
- },
+ "checks": [],
+ "signal": null,
+ "gpt": null,
  "positions": [],
- "live": {
-  "ts": "2026-12-30 12:21:04",
-  "total_mtm": 0,
-  "positions": []
- },
- "heartbeat": "2026-12-30 12:21:04",
+ "live": null,
+ "heartbeat": "2026-12-31 09:29:52",
  "day_ctx": {
-  "prev_close": 25274.85,
-  "prev_range_pct": 1.14,
-  "avg20_range_pct": 1.05
+  "prev_close": 25078.65,
+  "prev_range_pct": 1.87,
+  "avg20_range_pct": 1.1
  },
  "threshold": 0.04800176618094994,
  "est": {
-  "ts": "2026-12-30 11:41:06",
-  "spot": 25258.9,
+  "ts": "2026-12-31 09:25:06",
+  "spot": 25085.15,
   "ce": {
-   "strike": 25150,
-   "bid": 249.4,
-   "ask": 250.05,
-   "prem": 16253
+   "strike": 25000,
+   "bid": 218.0,
+   "ask": 218.35,
+   "prem": 14193
   },
   "pe": {
-   "strike": 25350,
-   "bid": 170.15,
-   "ask": 170.55,
-   "prem": 11086
+   "strike": 25200,
+   "bid": 193.35,
+   "ask": 193.85,
+   "prem": 12600
   }
  },
  "spot": {
-  "ltp": 25204.45,
-  "ts": "12:21:04"
+  "ltp": 25126.3,
+  "ts": "09:29:52"
  },
- "next_check": null,
- "session_over": "12:21"
+ "next_check": "09:45"
 }
