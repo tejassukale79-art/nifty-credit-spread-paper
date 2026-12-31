@@ -1,36 +1,19 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "expiry": "2027-01-05",
  "lot": 65,
  "alpha_now": {
-  "bar": "10:26",
-  "alpha": 0.042
+  "bar": "09:32",
+  "alpha": 0.978
  },
- "signal": {
-  "bar": "2026-12-30 10:26:00",
-  "side": "CE",
-  "alpha": 0.04177215189873418,
-  "spot": 25407.45,
-  "atm": 25400,
-  "strike": 25300,
-  "move30": -0.1995,
-  "iv": 11.24,
-  "f1": true,
-  "f2": true,
-  "take": true
- },
- "decision": "taken",
+ "signal": null,
+ "decision": null,
  "positions": [],
- "live": {
-  "ts": "2026-12-30 11:07:50",
-  "positions": [],
-  "total_mtm": 0
- },
- "heartbeat": "2026-12-30 11:07:50",
+ "live": null,
+ "heartbeat": "2026-12-31 09:35:00",
  "spot": {
-  "ltp": 25298.9,
-  "ts": "11:07:50",
+  "ltp": 25118.0,
+  "ts": "09:35:00",
   "src": "tick"
- },
- "session_over": "11:07"
+ }
 }
