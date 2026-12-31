@@ -7,17 +7,25 @@
   "candidates": []
  },
  "live": null,
- "heartbeat": "2026-12-30 15:35:13",
+ "heartbeat": "2026-12-31 09:19:11",
  "calendar": {
-  "ts": "2026-12-30 09:10:12",
+  "ts": "2026-12-31 09:10:11",
   "live": 13,
   "from_file": 0,
   "fo_ahead": [
    {
     "sym": "ANANDRATHI",
     "results": "2027-01-07"
+   },
+   {
+    "sym": "HCLTECH",
+    "results": "2027-01-12"
+   },
+   {
+    "sym": "TCS",
+    "results": "2027-01-12"
    }
   ],
-  "entry_target": "2027-01-04"
+  "entry_target": "2027-01-05"
  }
 }
