@@ -1366,3 +1366,10 @@
 2026-12-30 10:16:28  OPENED bear_call (1/1): sell 25450CE @ 167.95, buy 25850CE @ 28.15, credit 139.80, margin 16,913, SL 2,537, exit 2026-12-31 15:00
 2026-12-30 15:30:08  woke after 15:30 - market closed, no action on stale quotes
 2026-12-30 15:30:08  day done. open positions: 1/1 (state saved; run again tomorrow)
+2026-12-31 09:10:04  ============================================================
+2026-12-31 09:10:04  paper trading start | SL 15% of margin | exit next day 15:00
+2026-12-31 09:10:06  warm-up spot: 2309 bars (2026-12-22 09:15:00 -> 2026-12-30 15:40:00)
+2026-12-31 09:10:06  trading expiry 2027-01-05, lot 65
+2026-12-31 09:10:07  NSE holiday calendar loaded (16 closed days)
+2026-12-31 09:10:07  restored open position: bear_call 25450/25850
+2026-12-31 09:10:07  holding 1/1 positions
