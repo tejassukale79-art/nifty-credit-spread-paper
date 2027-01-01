@@ -68,7 +68,7 @@
  "gpt": null,
  "positions": [],
  "live": null,
- "heartbeat": "2027-01-01 12:22:00",
+ "heartbeat": "2027-01-01 12:25:01",
  "day_ctx": {
   "prev_close": 25309.9,
   "prev_range_pct": 1.05,
@@ -92,8 +92,10 @@
   }
  },
  "spot": {
-  "ltp": 25323.65,
-  "ts": "12:22:00"
+  "ltp": 25313.05,
+  "ts": "12:25:00"
  },
- "next_check": null
+ "next_check": null,
+ "note": "no signal at any checkpoint today",
+ "session_over": "12:25"
 }
