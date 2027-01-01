@@ -1376,3 +1376,9 @@
 2026-12-31 15:00:08  CLOSED bear_call 25450/25850 (TIME) net 6,033
 2026-12-31 15:30:08  woke after 15:30 - market closed, no action on stale quotes
 2026-12-31 15:30:08  day done. open positions: 0/1 (state saved; run again tomorrow)
+2027-01-01 09:10:05  ============================================================
+2027-01-01 09:10:05  paper trading start | SL 15% of margin | exit next day 15:00
+2027-01-01 09:10:06  warm-up spot: 2309 bars (2026-12-23 09:15:00 -> 2026-12-31 15:39:00)
+2027-01-01 09:10:06  trading expiry 2027-01-05, lot 65
+2027-01-01 09:10:07  NSE holiday calendar loaded (9 closed days)
+2027-01-01 09:10:07  holding 0/1 positions
