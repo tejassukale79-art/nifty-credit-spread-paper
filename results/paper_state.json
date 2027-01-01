@@ -1,4 +1,26 @@
 {
- "positions": [],
+ "positions": [
+  {
+   "date": "2027-01-01",
+   "expiry": "2027-01-05",
+   "type": "bear_call",
+   "kind": "CE",
+   "entry_ts": "2027-01-01 10:15:28",
+   "signal_ts": "2027-01-01 10:15:08",
+   "atm": 25250,
+   "lot": 65,
+   "short_strike": 25250,
+   "long_strike": 25650,
+   "credit": 120.1,
+   "margin": 18193.5,
+   "margin_blocked": 48945,
+   "short_entry": 137.35,
+   "long_entry": 17.25,
+   "alpha": 0.026582278481012658,
+   "alpha2": 0.04067796610169491,
+   "spot_entry": 25240.15,
+   "exit_date": "2027-01-04"
+  }
+ ],
  "live": []
 }
