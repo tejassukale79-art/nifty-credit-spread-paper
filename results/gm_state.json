@@ -7,26 +7,26 @@
   "lot_size": 100
  },
  "session": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "open": "09:00",
-  "end": "23:55",
+  "end": "17:00",
   "square_off": "23:25",
   "broker": "Upstox MIS",
   "us_dst": false,
-  "note": null
+  "note": "New Year Day: MCX session 09:00-17:00 only"
  },
  "today": {
-  "date": "2026-12-31",
-  "trades": 2,
-  "net": -16511
+  "date": "2027-01-01",
+  "trades": 0,
+  "net": 0
  },
- "margin_1lot": 126219,
+ "margin_1lot": 127373,
  "margin_product": "MIS",
- "margin_ts": "2026-12-31 08:55:02",
- "heartbeat": "2026-12-31 23:57:55",
+ "margin_ts": "2027-01-01 08:55:02",
+ "heartbeat": "2027-01-01 08:59:55",
  "ltp": {
   "px": 124368.0,
-  "ts": "2026-12-31 23:57:55"
+  "ts": "2027-01-01 08:59:55"
  },
  "signal": {
   "bar": "2026-12-31 23:40:00",
