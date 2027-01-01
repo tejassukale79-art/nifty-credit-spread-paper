@@ -1383,3 +1383,5 @@
 2027-01-01 09:10:07  NSE holiday calendar loaded (9 closed days)
 2027-01-01 09:10:07  holding 0/1 positions
 2027-01-01 10:15:28  OPENED bear_call (1/1): sell 25250CE @ 137.35, buy 25650CE @ 17.25, credit 120.10, margin 18,194, SL 2,729, exit 2027-01-04 15:00
+2027-01-01 15:30:08  woke after 15:30 - market closed, no action on stale quotes
+2027-01-01 15:30:08  day done. open positions: 1/1 (state saved; run again tomorrow)
