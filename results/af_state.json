@@ -3,17 +3,63 @@
  "expiry": "2027-01-05",
  "lot": 65,
  "alpha_now": {
-  "bar": "10:19",
-  "alpha": 0.751
+  "bar": "10:22",
+  "alpha": 0.809
  },
- "signal": null,
- "decision": null,
- "positions": [],
- "live": null,
- "heartbeat": "2027-01-01 10:20:32",
+ "signal": {
+  "bar": "2027-01-01 10:22:00",
+  "side": "PE",
+  "alpha": 0.8088607594936709,
+  "spot": 25256.7,
+  "atm": 25250,
+  "strike": 25350,
+  "move30": -0.06,
+  "iv": 11.36,
+  "f1": true,
+  "f2": true,
+  "take": true
+ },
+ "decision": "taken",
+ "positions": [
+  {
+   "date": "2027-01-01",
+   "side": "PE",
+   "strike": 25350,
+   "expiry": "2027-01-05",
+   "lot": 65,
+   "qty": 65,
+   "key": "NSE_FO|44052",
+   "signal_bar": "10:22",
+   "alpha": 0.8089,
+   "move30_pct": -0.06,
+   "atm_iv_pct": 11.36,
+   "spot_entry": 25258.6,
+   "stop_px": 116.66,
+   "entry_ts": "2027-01-01 10:23:20",
+   "entry": 166.65,
+   "bid_entry": 166.2,
+   "premium_paid": 10832.25,
+   "last_ltp": 169.05
+  }
+ ],
+ "live": {
+  "ts": "2027-01-01 10:25:35",
+  "positions": [
+   {
+    "strike": 25350,
+    "side": "PE",
+    "ltp": 169.05,
+    "src": "tick",
+    "mtm": 156.0,
+    "mtm_pct": 1.44
+   }
+  ],
+  "total_mtm": 156.0
+ },
+ "heartbeat": "2027-01-01 10:25:35",
  "spot": {
-  "ltp": 25239.45,
-  "ts": "10:20:32",
+  "ltp": 25252.4,
+  "ts": "10:25:35",
   "src": "tick"
  }
 }
