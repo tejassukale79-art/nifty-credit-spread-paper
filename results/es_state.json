@@ -7,10 +7,10 @@
   "candidates": []
  },
  "live": null,
- "heartbeat": "2026-12-31 15:35:11",
+ "heartbeat": "2027-01-01 09:19:11",
  "calendar": {
-  "ts": "2026-12-31 09:10:11",
-  "live": 13,
+  "ts": "2027-01-01 09:10:11",
+  "live": 18,
   "from_file": 0,
   "fo_ahead": [
    {
@@ -24,8 +24,20 @@
    {
     "sym": "TCS",
     "results": "2027-01-12"
+   },
+   {
+    "sym": "ICICIGI",
+    "results": "2027-01-13"
+   },
+   {
+    "sym": "ICICILIFE",
+    "results": "2027-01-13"
+   },
+   {
+    "sym": "INFY",
+    "results": "2027-01-13"
    }
   ],
-  "entry_target": "2027-01-05"
+  "entry_target": "2027-01-06"
  }
 }
