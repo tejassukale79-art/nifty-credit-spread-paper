@@ -3,7 +3,7 @@
  "watch_key": "MCX_FO|581880",
  "watching": "GOLDM27FEBFUT",
  "position": null,
- "note": null,
+ "note": "flat after 17:00",
  "pending_exit": null,
  "contract": {
   "symbol": "GOLDM27FEBFUT",
@@ -22,11 +22,11 @@
  },
  "eligible_today": true,
  "traded_today": null,
- "heartbeat": "2027-01-01 17:00:46",
+ "heartbeat": "2027-01-01 17:02:00",
  "ltp": {
   "px": 124572.0,
   "src": "tick",
-  "ts": "17:00:46"
+  "ts": "17:01:59"
  },
  "kama": {
   "bar": "2027-01-01 16:00:00",
