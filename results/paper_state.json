@@ -24,7 +24,7 @@
  ],
  "live": [
   {
-   "ts": "2027-01-01 14:38:08",
+   "ts": "2027-01-01 14:43:08",
    "type": "bear_call",
    "kind": "CE",
    "short_strike": 25250,
@@ -33,11 +33,11 @@
    "margin": 18193.5,
    "entry_ts": "2027-01-01 10:15:28",
    "exit_date": "2027-01-04",
-   "short_px": 123.6,
-   "long_px": 10.25,
-   "cost_to_close": 113.35,
-   "mtm": 438.75,
-   "mtm_pct_margin": 2.4115755627009645,
+   "short_px": 125.75,
+   "long_px": 10.45,
+   "cost_to_close": 115.3,
+   "mtm": 311.99999999999983,
+   "mtm_pct_margin": 1.7148981779206849,
    "sl_amount": 2729.025
   }
  ]
