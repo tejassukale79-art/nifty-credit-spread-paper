@@ -58,7 +58,7 @@
  "gpt": null,
  "positions": [],
  "live": null,
- "heartbeat": "2027-01-01 11:56:33",
+ "heartbeat": "2027-01-01 12:01:34",
  "day_ctx": {
   "prev_close": 25309.9,
   "prev_range_pct": 1.05,
@@ -82,8 +82,8 @@
   }
  },
  "spot": {
-  "ltp": 25287.55,
-  "ts": "11:56:33"
+  "ltp": 25276.45,
+  "ts": "12:01:33"
  },
  "next_check": "12:15"
 }
